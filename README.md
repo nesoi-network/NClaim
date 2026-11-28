@@ -47,5 +47,15 @@ Licensed under the NESOI Plugin License v1.0.
 
 ## Screenshots
 
-![2025-06-17_15 36 48](https://github.com/user-attachments/assets/3dbfbaf5-a3a4-4dc5-98a4-45ab483742cd)
-![2025-06-17_15 37 52](https://github.com/user-attachments/assets/c5705bba-8e42-4877-b53c-4379fcd379a4)
+<img width="1872" height="1057" alt="kapak" src="https://github.com/user-attachments/assets/a96a9073-4a08-45fe-aa72-0243b41abca5" />
+<img width="1920" height="1080" alt="manage claim menu 1" src="https://github.com/user-attachments/assets/b604b43e-ca4b-4433-afaf-f91c66f3b00b" />
+<img width="1920" height="1080" alt="manage claim menu 2" src="https://github.com/user-attachments/assets/c2ea2e03-8b7e-4b03-ae03-d781b34a784a" />
+<img width="1920" height="1080" alt="manage claim menu 3" src="https://github.com/user-attachments/assets/a1f8adba-2688-40f3-bd19-03936a93ea11" />
+<img width="1920" height="1080" alt="manage claim menu 4" src="https://github.com/user-attachments/assets/4e63583c-a502-4bcc-977b-523af47071e3" />
+<img width="1920" height="1080" alt="manage claim menu 5" src="https://github.com/user-attachments/assets/21b4c526-63c8-4353-9b31-f8a4d5fa0a0f" />
+<img width="1920" height="1080" alt="manage claim menu 6" src="https://github.com/user-attachments/assets/21f81270-d939-4cb2-a930-76c05f793ff0" />
+<img width="1920" height="1080" alt="manage claim menu 7" src="https://github.com/user-attachments/assets/7ed98bf9-1eed-4c95-af46-78aebbebb927" />
+<img width="1920" height="1080" alt="manage claim menu 8" src="https://github.com/user-attachments/assets/793b5071-1a91-462d-8750-91c491b2eee7" />
+<img width="1920" height="1080" alt="manage claim menu 9" src="https://github.com/user-attachments/assets/4de050b4-b2d8-445d-a1ea-5b92a70bb5b5" />
+<img width="1920" height="1080" alt="manage claim menu 10" src="https://github.com/user-attachments/assets/028a1b99-431d-426a-8185-6087df7d510e" />
+
